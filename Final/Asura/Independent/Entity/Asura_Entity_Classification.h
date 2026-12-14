@@ -1,0 +1,56 @@
+#ifndef ASURA_ENTITY_CLASSIFICATION_H
+#define ASURA_ENTITY_CLASSIFICATION_H
+
+// Engine entity classifications; each entity class stores its value in Classification. ProjectSpecific and up are
+// the project's own classes, below LastEngineClassification are engine classes.
+enum ASURA_ENTITY_CLASSIFICATION {
+    AsuraEntityClass_TimeTrigger = 1,
+    AsuraEntityClass_CutsceneController = 3,
+    AsuraEntityClass_Glass = 6,
+    AsuraEntityClass_PhysicsObject = 7,
+    AsuraEntityClass_DestructibleLight = 9,
+    AsuraEntityClass_ParticleGenerator = 10,
+    AsuraEntityClass_SplitterBlock = 11,
+    AsuraEntityClass_CountedTrigger = 13,
+    AsuraEntityClass_SoundController = 14,
+    AsuraEntityClass_AdvancedLight = 17,
+    AsuraEntityClass_AdvancedVolumeTrigger = 20,
+    AsuraEntityClass_Lift = 21,
+    AsuraEntityClass_DamageVolume = 22,
+    AsuraEntityClass_MusicTrigger = 24,
+    AsuraEntityClass_FMVTrigger = 28,
+    AsuraEntityClass_MetaMusicTrigger = 31,
+    AsuraEntityClass_PFX_Effect = 33,
+    AsuraEntityClass_Template = 34,
+    AsuraEntityClass_LookAtTrigger = 35,
+    AsuraEntityClass_ClockTrigger = 36,
+    AsuraEntityClass_LogicTrigger = 38,
+    AsuraEntityClass_ClientVolumeTrigger = 40,
+    AsuraEntityClass_StartPoint = 41,
+    AsuraEntityClass_TimelineTrigger = 42,
+    AsuraEntityClass_EnvTextureAnimControl = 43,
+    AsuraEntityClass_CameraVolume = 51,
+    AsuraEntityClass_ProxyTrigger = 52,
+    AsuraEntityClass_Node = 53,
+    AsuraEntityClass_OrientedNode = 54,
+    AsuraEntityClass_GamesceneNode = 55,
+    AsuraEntityClass_CoverpointNode = 56,
+    AsuraEntityClass_GuardZone = 57,
+    AsuraEntityClass_AttractorNode = 58,
+    AsuraEntityClass_Spline = 59,
+    AsuraEntityClass_GamesceneSpline = 60,
+    AsuraEntityClass_GamesceneBase = 61,
+    AsuraEntityClass_DialogueTrigger = 62,
+    AsuraEntityClass_LiftNode = 63,
+    AsuraEntityClass_LiftSpline = 64,
+    AsuraEntityClass_Teleporter = 68,
+    AsuraEntityClass_TeleportDestination = 69,
+    AsuraEntityClass_ForceField_Conveyor = 72,
+    AsuraEntityClass_AttractorController = 73,
+    AsuraEntityClass_ConsoleVar = 74,
+    AsuraEntityClass_StreamingBackgroundSoundController = 76,
+    AsuraEntityClass_LastEngineClassification = 77,
+    AsuraEntityClass_ProjectSpecific = 32768
+};
+
+#endif

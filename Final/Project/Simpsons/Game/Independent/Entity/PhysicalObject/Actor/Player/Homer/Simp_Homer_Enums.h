@@ -1,0 +1,10 @@
+#ifndef SIMP_HOMER_ENUMS_H
+#define SIMP_HOMER_ENUMS_H
+
+// Homer's forms: on foot, or one of the ball forms.
+enum SIMP_HOMER_STATE {
+    SIMP_HOMER_ON_FOOT = 0, SIMP_HOMER_FAT_BALL, SIMP_HOMER_GUMMI, SIMP_HOMER_HELIUM_BALL,
+    SIMP_HOMER_FIRE_BALL, SIMP_HOMER_NUM_BALLS
+};
+
+#endif
